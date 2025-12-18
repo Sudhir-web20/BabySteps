@@ -1,0 +1,8 @@
+{
+  "name": "BabySteps",
+  "description": "An elegant, AI-powered parenting companion for the first year, featuring milestone tracking, daily logs, and supportive guidance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
